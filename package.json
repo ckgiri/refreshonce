@@ -1,0 +1,51 @@
+{
+  "name": "refreshonce",
+  "version": "1.0.0",
+  "description": "A fetch wrapper that renews an expired login once, then retries every request that failed.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "fetch",
+    "refresh-token",
+    "access-token",
+    "token-refresh",
+    "401",
+    "auth",
+    "jwt",
+    "oauth",
+    "retry",
+    "interceptor",
+    "web-locks"
+  ],
+  "author": "CK Giri (https://github.com/ckgiri)",
+  "homepage": "https://github.com/ckgiri/refreshonce#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/refreshonce.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ckgiri/refreshonce/issues"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
